@@ -1,5 +1,7 @@
 # risk-optimizer — the efficient frontier of security spend
 
+[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/Fhionnghaile/risk-optimizer/badge)](https://securityscorecards.dev/viewer/?uri=github.com/Fhionnghaile/risk-optimizer)
+
 <!-- at-a-glance -->
 > **The provably optimal way to spend a security budget — the efficient frontier of spend vs residual risk.**  
 > **Result:** 8 tests; the exact optimum dominates every baseline (worked example: 71% loss cut at £400k, greedy £313k/yr worse).  
