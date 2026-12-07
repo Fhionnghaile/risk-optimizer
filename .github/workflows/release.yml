@@ -22,7 +22,7 @@ jobs:
       - name: Source archive
         run: git archive --format=tar.gz --prefix=risk-optimizer-${{ github.ref_name }}/ -o risk-optimizer-${{ github.ref_name }}.tar.gz HEAD
       - name: SBOM (SPDX)
-        uses: anchore/sbom-action@e22c389904149dbc22b58101806040fa8d37a610 # v0
+        uses: anchore/sbom-action@dfcb83b97731532d72be422cbc51ee64adb6fd56 # v0.24.4
         with:
           path: .
           format: spdx-json
